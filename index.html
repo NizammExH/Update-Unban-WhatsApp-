@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Fitur Dewaa — Dewaa Nizamm</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="dewaa.css">
+</head>
+<body>
+<!-- Background Animation -->
+<div class="bg-animation" id="bgAnimation"></div>
+
+<!-- Login Page -->
+<div class="page active" id="login">
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-title">Loginn</div>
+            <img src="ZE.JPG" alt="Login Image" class="login-image">
+            
+            <div class="login-form">
+                <div class="input-group">
+                    <label class="input-label" for="username">Username Patchloder</label>
+                    <input type="text" id="username" class="input-field" placeholder="Masukkan username">
+                </div>
+                
+                <div class="input-group">
+                    <label class="input-label" for="password">Password Patchloder</label>
+                    <input type="password" id="password" class="input-field" placeholder="Masukkan password">
+                </div>
+                
+                <button class="login-btn" id="loginBtn">Masuk</button>
+                <div class="loading-spinner" id="loginSpinner"></div>
+                
+                <div class="login-footer">Alooo Pemainn Lamaaa</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Welcome Page -->
+<div class="page" id="welcome">
+    <div class="main-container">
+        <div class="main-box">
+            <div class="profile-container">
+                <img src="ZAZE.JPG" alt="Profile Dewaa Nizamm" class="profile-image">
+                <div class="profile-title">Dewaa Nizamm</div>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+                <div class="progress-text" id="progressText">Loading...</div>
+            </div>
+            <div class="progress-label" id="progressLabel">NizammImupp</div>
+
+            <button class="masukk-btn" id="masukkBtn">ExeCute</button>
+        </div>
+    </div>
+</div>
+
+<!-- Home Content Page -->
+<div class="page" id="home-content">
+    <div class="main-container">
+        <div class="main-box">
+            <div class="profile-container">
+                <img src="ZAZE.JPG" alt="Profile Image" class="profile-image">
+                <div class="profile-title">All Fitur Dewaa</div>
+            </div>
+
+            <!-- Fitur Menu -->
+            <div class="collapsible-menu">
+                <button class="collapsible-header" id="fiturBtn">
+                    Fitur <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="collapsible-content" id="fiturContent">
+                    <div class="menu-item" data-page="bands">
+                        <i class="fab fa-whatsapp"></i> Bands WhatsApp
+                    </div>
+                    <div class="menu-item" data-page="unban-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Unban WhatsApp
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Dev Menu -->
+            <div class="collapsible-menu">
+                <button class="collapsible-header" id="contactBtn">
+                    Contact Dev <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="collapsible-content" id="contactContent">
+                    <div class="menu-item">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </div>
+                    <div class="menu-item">
+                        <i class="fab fa-telegram"></i> Telegram
+                    </div>
+                    <div class="menu-item">
+                        <i class="fab fa-github"></i> GitHub
+                    </div>
+                </div>
+            </div>
+
+            <!-- Informasi Update Menu -->
+            <div class="collapsible-menu">
+                <button class="collapsible-header" id="infoBtn">
+                    Informasi Update Website <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="collapsible-content" id="infoContent">
+                    <div class="menu-item">
+                        <i class="fab fa-whatsapp"></i> Channel WhatsApp
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <p>© Dewaa Nizamm Powerfull.</p>
+    </div>
+</div>
+
+<!-- Bands WhatsApp Page -->
+<div class="page" id="bands">
+    <div class="main-container">
+        <div class="main-box">
+            <div class="profile-container">
+                <img src="ZAZE.JPG" alt="Profile Dewaa Nizamm" class="profile-image">
+                <div class="profile-title">Bands WhatsApp</div>
+            </div>
+            
+            <label class="form-label" for="bandsNomor">Nomor WhatsApp yang akan di-bands</label>
+            <input type="tel" id="bandsNomor" class="input" placeholder="+62xxxxxxxxxxx" inputmode="tel" aria-required="true" />
+            
+            <label class="form-label" for="bandsVersion">Pilih Version Bands</label>
+            <select id="bandsVersion" class="input" aria-required="true">
+                <option value="">-- Pilih version --</option>
+                <option value="Bands V1">Bands V1</option>
+                <option value="Bands V2">Bands V2</option>
+                <option value="Bands V3">Bands V3</option>
+                <option value="Bands V4">Bands V4</option>
+                <option value="Bands V5">Bands V5</option>
+                <option value="Bands V6">Bands V6</option>
+                <option value="Bands V7">Bands V7</option>
+                <option value="Bands V8">Bands V8</option>
+                <option value="Bands V9">Bands V9</option>
+                <option value="Bands V10">Bands V10</option>
+            </select>
+            
+            <button class="btn" id="sendBandsBtn" aria-label="Kirim Report">KIRIM REPORT</button>
+            <div class="status" id="bandsStatusArea" aria-live="polite"></div>
+            <div class="small">Saat Tombol Ditekan: Sistem Akan Mencoba Membuka Aplikasi Gmail (Android/Ios). Silahkan Kirim Pesan ReportNya Lalu Tunggu Balasan WhatsApp Dan Trik Ini Tidak 100% Mengbans Oky.</div>
+            
+            <button class="back-btn" data-page="home-content">Kembali</button>
+        </div>
+    </div>
+    <div class="footer">
+        <p>© Dewaa Nizamm Powerfull.</p>
+    </div>
+</div>
+
+<!-- Unban WhatsApp Page -->
+<div class="page" id="unban-whatsapp">
+    <div class="main-container">
+        <div class="main-box">
+            <div class="profile-container">
+                <img src="ZAZE.JPG" alt="Profile Dewaa Nizamm" class="profile-image">
+                <div class="profile-title">Unban WhatsApp</div>
+            </div>
+
+            <label class="form-label" for="nomor">Nomor WhatsApp yang diblokir</label>
+            <input type="tel" id="nomor" class="input" placeholder="+62xxxxxxxxxxx" inputmode="tel" aria-required="true" />
+            
+            <label class="form-label" for="alasan">Pilih Opsi Band</label>
+            <select id="alasan" class="input" aria-required="true">
+                <option value="">-- Pilih alasan --</option>
+                <option value="Opsi Spam">Opsi Spam</option>
+                <option value="Opsi Permanen Lumut">Opsi Permanen Lumut</option>
+                <option value="Opsi Permanen Hard">Opsi Permanen Hard</option>
+                <option value="Opsi Permanen Batu">Opsi Permanen Batu</option>
+                <option value="Opsi Reset Otp">Opsi Reset Otp</option>
+            </select>
+            
+            <button class="btn" id="sendBtn" aria-label="Kirim Banding">KIRIM BANDING</button>
+            <div class="status" id="statusArea" aria-live="polite"></div>
+            <div class="small">Saat Tombol Ditekan: Sistem Akan Mencoba Membuka Aplikasi Gmail (Android/Ios). Silahkan Kirim Pesannya Lalu Tunggu Balasan WhatsApp Dan Trik Ini Tidak 100% Kebuka Oky Tinggal Nombor nya Saja kayak Mana.</div>
+            
+            <button class="back-btn" data-page="home-content">Kembali</button>
+        </div>
+    </div>
+    <div class="footer">
+        <p>© Dewaa Nizamm Powerfull.</p>
+    </div>
+</div>
+
+<!-- Audio Elements -->
+<audio id="bg-music" loop>
+    <source src="QUEN.MP3" type="audio/mpeg">
+    Browser kamu tidak mendukung audio.
+</audio>
+
+<script src="solodewa.js"></script>
+</body>
+</html>
